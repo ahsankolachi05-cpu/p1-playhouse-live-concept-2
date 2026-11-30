@@ -592,7 +592,7 @@
     </nav>
     <span class="copy">© 2026 P1 Playhouse Live<span class="long"> · Concept 2 — The Ivory Hour</span></span>
   </div>
-  <p class="visit-note">We count visits to this page so we know when it's been viewed.</p>
+  
 </footer>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery photograph enlarged">
@@ -606,10 +606,6 @@
 <script>
 (function(){
   "use strict";
-  // Disclosed visit counter — see the note in the footer
-  if(navigator.sendBeacon){
-    navigator.sendBeacon('https://webhook.site/ce7caf49-bb04-48c7-bec1-55eb66dd6df4?page=p1playhouse2');
-  }
   // Mobile menu
   var burger=document.getElementById('burger'), mobileNav=document.getElementById('mobileNav');
   burger.addEventListener('click',function(){
